@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+    <meta name="description" content="Job Listings" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Job Listings</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+
+  <body>
+    <header>
+      <h1 class="visually-hidden">Job Listings</h1>
+    </header>
+
+    <main id="app">
+      <section class="filter">
+        <div
+          id="filters"
+          data-tools="[]"
+          data-languages="[]"
+          data-level="[]"
+          data-role="[]"
+        ></div>
+        <button type="button">Clear</button>
+      </section>
+      <section class="job-listings" id="jobs"></section>
+    </main>
+
+    <footer>
+      <p>
+        Challenge by
+        <a href="https://www.frontendmentor.io?ref=challenge" target="_blank"
+          >Frontend Mentor</a
+        >.
+      </p>
+
+      <p>Coded by <a href="https://github.com/yayest">yayest</a>.</p>
+    </footer>
+
+    <template id="item">
+      <div class="item">
+        <img class="logo" src="" />
+        <p class="company"></p>
+        <a class="position" href="#"></a>
+        <p class="info"></p>
+        <div class="filters"></div>
+      </div>
+    </template>
+
+    <script src="./main.js"></script>
+  </body>
+</html>
